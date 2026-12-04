@@ -1,0 +1,19 @@
+# fintech-multipart-payment-media
+
+> Python service for multipart payment media uploads with audit records and risk-aware actions.
+
+## What this repository proves
+
+User outcome: A runnable payment-media workflow that uploads in parts and records a deterministic review decision.
+Use case: fintech-media-upload
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.multipart.create`
+
+Infrai capabilities used: storage.bucket.create, storage.multipart.create, storage.multipart.presign_part, storage.multipart.complete, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `tests/test_fintech_upload.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
